@@ -13,7 +13,7 @@
 
 |            | Title                                                        | Link                                                         |
 | ---------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| KDD 2025   | Progressive Dependency Representation Learning for Stock Ranking in Uncertain Risk Contrasting | [📄 PDF](https://dl.acm.org/doi/pdf/10.1145/3690624.3709189)     |
+| KDD 2025   | Progressive Dependency Representation Learning for Stock Ranking in Uncertain Risk Contrasting | [📄 PDF](https://dl.acm.org/doi/pdf/10.1145/3690624.3709189) • [💻 Code](https://github.com/xieyanzhe/PDU)  |
 | IJCAI 2024 | RSAP-DFM: Regime-Shifting Adaptive Posterior Dynamic Factor Model for Stock Returns Prediction | [📄 PDF](https://www.ijcai.org/proceedings/2024/0676.pdf)     |
 | IJCAI 2024 | Automatic De-Biased Temporal-Relational Modeling for Stock Investment Recommendation | [📄 PDF](https://www.ijcai.org/proceedings/2024/0221.pdf)     |
 | AAAI 2022  | FactorVAE: A Probabilistic Dynamic Factor Model Based on Variational Autoencoder for Predicting Cross-Sectional Stock Returns | [📄 PDF](https://cdn.aaai.org/ojs/20369/20369-13-24382-1-2-20220628.pdf) • [💻 Code](https://github.com/x7jeon8gi/FactorVAE) |
