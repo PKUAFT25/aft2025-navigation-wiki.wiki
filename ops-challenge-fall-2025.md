@@ -1,3 +1,1 @@
-# WIP
-
-* Repo Link:
+* Repo Link: https://github.com/PKUAFT25/ops-challenge-fall-2025
