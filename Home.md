@@ -1,9 +1,13 @@
-# Welcome to the aft2025-navigation-wiki!
+# AFT25-navigation-wiki
 
-This wiki serves as a central hub for the AFT2025 project. Use the sidebar on the right to quickly navigate between the different sections.
+欢迎来到本 wiki，可以使用右侧的侧边栏在不同部分之间快速导航～
 
 ## Contents
 
-- [[Linux & Git]] – Resources and tutorials on Linux and Git.
-- [[ops-challenge-fall-2025]] – Details and materials for the Fall 2025 OPS challenge.
-- [[Paper List]] – Curated list of papers relevant to the project.
+- [[Linux & Git]] – 一些推荐的学习 Linux 和 Git 的资料
+- [[ops-challenge-fall-2025]] – 算子比赛相关
+- [[Paper List]] – 论文复现组收集的一些论文
+- [[AFT‐2025内培基础文档集]] - 入门资料/往届资源整合
+
+
+
