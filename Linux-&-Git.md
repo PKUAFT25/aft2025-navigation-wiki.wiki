@@ -7,6 +7,8 @@ Git是团队协作/代码版本管理的标准工具，一个小项目就能上�
 * [[清华科协2025暑培](https://summer25.net9.org/basic/index_basic/)](https://summer25.net9.org/basic/index_basic/)
 * [[中科大Linux用户协会 Linux101](https://101.lug.ustc.edu.cn/)](https://101.lug.ustc.edu.cn/)
 
+以下速查来自 acwing
+
 ## 1. 常用文件管理命令
 
 1.  `ctrl c`: 取消命令，并且换行
