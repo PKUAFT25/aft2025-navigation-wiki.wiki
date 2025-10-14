@@ -2,6 +2,8 @@ Linux是无数程序员打造的标准开发生态，绝大多数专业的工具
 
 Git是团队协作/代码版本管理的标准工具，一个小项目就能上手，而一场算子比赛就是不二之选
 
+对于使用 Win 的同学，强烈建议装一下 [wsl](https://learn.microsoft.com/en-us/windows/wsl/install)（Linux 子系统）；对于 Mac 同学，由于底层类似，所有指令几乎都能照搬，或者借助 [brew](https://brew.sh/) 安装
+
 参考入门文档：
 
 * [[清华科协2025暑培](https://summer25.net9.org/basic/index_basic/)](https://summer25.net9.org/basic/index_basic/)
