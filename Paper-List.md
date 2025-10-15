@@ -61,4 +61,6 @@
 | Detecting Lead-Lag Relationships in Stock Returns and Portfolio Strategies | [📄 PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4599565) |
 | Deep Kalman Filters Can Filter                               | [📄 PDF](https://www.researchgate.net/publication/375025751_Deep_Kalman_Filters_Can_Filter) |
 | Trading Volume Alpha                                         | [📄 PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802345) |
+| Enhancing Time Series Momentum Strategies Using Deep Neural Networks                                         | [📄 PDF](https://arxiv.org/abs/1904.04912) |
+
 
