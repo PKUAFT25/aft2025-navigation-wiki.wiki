@@ -45,7 +45,7 @@
 
 ## QF
 
-> Finance papers are usually longer and more detailed, focusing on practical financial scenarios.
+> Mostly from [oxford-man institute of quantitative finance](https://oxford-man.ox.ac.uk/). Finance papers are usually longer and more detailed, focusing on practical financial scenarios.
 
 | Title                                                        | Link                                                         |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
