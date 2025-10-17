@@ -365,3 +365,9 @@ scp ~/.vimrc ~/.tmux.conf myserver:
 35.  `git stash drop`：删除栈顶存储的修改
 36.  `git stash pop`：将栈顶存储的修改恢复到当前分支，同时删除栈顶元素
 37.  `git stash list`：查看栈中所有元素
+
+## 7. 性能监测
+
+1. `free`: 查看总的内存占用，例如 `watch -n 1 free -g`
+2. `top`: 查看各个进程的各种占用，或者 `htop`
+3. `nvidia-smi -i`: 看GPU，或者安装 `gpustat`
