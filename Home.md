@@ -1,6 +1,8 @@
 # AFT25-navigation-wiki
 
-欢迎来到本 wiki，可以使用右侧的侧边栏在不同部分之间快速导航～
+欢迎来到 AFT25-navigation-wiki，可以使用右侧的侧边栏在不同部分之间快速导航～
+
+加入AFT25 Organization：由于 Github 组织必须是邀请加入，一些机制必须是内部人员才能使用，辛苦大家填一下[表格](https://docs.google.com/spreadsheets/d/11_gYQkO51mtQ74B2Vb0jcHSLxXPgrOErVHq50M16zpQ/edit?usp=sharing)，会有自动脚本定时邀请大家~
 
 ## Contents
 
